@@ -1,0 +1,17 @@
+# 运行时依赖
+segno>=1.6
+pillow>=10
+click>=8.1
+python-dotenv>=1.0
+opencv-python>=4.8
+
+# QR 解码（接收端与发送端光学 round-trip 测试）
+# zxing-cpp 是首选：纯 wheel 安装、字节模式可无损回读二进制帧。
+# pyzbar 需要系统级 zbar 动态库（brew install zbar / apt install libzbar0），
+# 缺库时自动退回 zxing-cpp。
+zxing-cpp>=2.0
+pyzbar>=1.8.0
+
+# 测试
+pytest>=7.4
+numpy>=1.24

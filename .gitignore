@@ -1,0 +1,23 @@
+# 运行时与敏感文件 — 不进入版本控制
+.env
+venv/
+.venv/
+data/
+logs/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.score.json
+*.pyc
+*.pyo
+*.tmp
+*.temp
+dist/
+build/
+coverage/
+.next/
+.nuxt/
+target/
+
+# 注意：qrcode.jpg 与 .env.example 必须提交
